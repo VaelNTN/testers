@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>VaelNTN Games – Become a Tester</title>
-<meta name="description" content="Join the VaelNTN closed tests on Google Play: join one group, then tap 'Become a tester' for each app.">
+<meta name="description" content="Join the VaelNTN closed tests on Google Play: join one group, then tap 'Become a tester' for each of the 14 apps.">
 <style>
   :root { --bg:#0b0f1e; --card:#141a30; --line:#263056; --text:#eef1fb; --dim:#a4adcc; --accent:#6ee7ff; --go:#39d98a; }
   * { box-sizing:border-box; }
@@ -42,12 +42,12 @@
 <body>
 <main>
   <h1>Help test VaelNTN games</h1>
-  <p class="lead">7 free Android apps in closed testing on Google Play. Each app needs 12 testers for 14 days before it can launch – joining all 7 takes about 5 minutes.</p>
+  <p class="lead">14 free Android apps in closed testing on Google Play. Each app needs 12 testers for 14 days before it can launch – joining all 14 takes about 10 minutes.</p>
 
   <section>
     <span class="step">Step 1</span>
     <h2>Join the tester group (once)</h2>
-    <p>Google only lets group members join the tests. Use the same Google account as on your Android phone. This one group covers all 7 apps.</p>
+    <p>Google only lets group members join the tests. Use the same Google account as on your Android phone. This one group covers all 14 apps.</p>
     <a class="btn" href="https://groups.google.com/g/vaelntn-games-testers">Join the Google Group</a>
   </section>
 
@@ -55,7 +55,7 @@
     <span class="step">Step 2</span>
     <h2>Tap "Become a tester" for every app</h2>
     <p>Being in the group is not enough: Google only counts you after you tap <strong>Become a tester</strong> on each app's page. Then install it from Google Play.</p>
-    <div class="progress"><div class="bar"><span id="bar"></span></div><span id="count">0 / 7</span></div>
+    <div class="progress"><div class="bar"><span id="bar"></span></div><span id="count">0 / 14</span></div>
     <div id="games"></div>
   </section>
 
@@ -80,6 +80,13 @@
     ['com.bestgpsthereis.app', 'Road Mapper', 'Turn-by-turn GPS navigation for walking, cycling, cars and trucks.'],
     ['com.aivirusworld.game', 'AI VIRUSWORLD', 'Turn-based cyber strategy: lead a rogue AI and infect the world.'],
     ['com.pockettanksduel.game', 'Matey Tanks', 'Artillery duels: set your angle and power and blast rival tanks.'],
+    ['com.skycommand.flightsim', 'SkyCommand Flight Sim', '3D flight sim: fly a jet, an airliner or a bush plane over mountains and sea.'],
+    ['com.faircoinslots.game', 'Piggy Bank Slots', 'Free slot fun with virtual coins only: spin, build your city and play mini games.'],
+    ['com.onewalkfighter.game', '1-Walk Fighter', 'One-tap martial arts: strike left or right as enemies enter your zone.'],
+    ['com.vaelntn.animalhub', 'Wild Animal Hub', '6 animal mini games: climbing cats and dogs, a hungry piranha and a parkour frog.'],
+    ['com.vaelntn.racinghub', 'Turbo Racing Hub', '4 racing games: street racing, drifting, desert rally and animal karts.'],
+    ['com.fakeadsrealgame.game', 'Fake Ads: The Real Game', 'The mini games from mobile ads, but this time you can really play them.'],
+    ['com.worldmatch.chat', 'WorldMatch Chat', '18+ global 1-on-1 chat: meet people from other countries.'],
   ];
   const KEY = 'vaelntn-tester-done';
   const done = new Set(JSON.parse(localStorage.getItem(KEY) || '[]'));
